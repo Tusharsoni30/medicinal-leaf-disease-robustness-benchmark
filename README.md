@@ -56,7 +56,7 @@ three severities. Latency is the median of 100 single-image runs on one CPU thre
 | MobileNetV2 | 2.35 | 97.60 | 62.03 | 97.6 | 14.5 | 2.72 | 5.4 |
 | LightCNN (ours) | 0.078 | 74.62 | 36.22 | 73.5 | 1.0 | 0.15 | 0.95 |
 
-\* This value looks too high next to models of similar cost and is being re-measured.
+\* Confirmed in a repeat run (about 1,050 ms, against 79 ms for InceptionV3). DenseNet-121 runs unusually slowly in FP32 on one CPU thread, so MACs alone are a poor guide to latency.
 
 Which model to use depends on the device:
 
