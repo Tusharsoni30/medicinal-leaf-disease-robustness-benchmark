@@ -4,7 +4,7 @@ A leakage-controlled benchmark of twelve deep-learning models for recognising
 diseases on medicinal-plant leaves, with tests for field robustness, early
 infection, image-source bias and deployment cost.
 
-**Author:** Tushar Soni, School of Computing Science and Engineering, VIT Bhopal University
+**Authors:** Tushar Soni, Tanuj Tanmay Patel and Animesh Singh, School of Computing Science and Engineering, VIT Bhopal University
 
 **Status:** manuscript in preparation (IEEE conference format)
 
@@ -14,7 +14,7 @@ infection, image-source bias and deployment cost.
 
 Leaf-disease models in published work often report 97 to 99 percent accuracy.
 Those numbers usually come from clean, lab-style photos, and they drop sharply
-on real field photos. I wanted to know three things for medicinal plants:
+on real field photos. We wanted to know three things for medicinal plants:
 
 1. How much accuracy survives when the photo is noisy, blurred, compressed or badly lit?
 2. Does a model that wins on clean images also win in the field?
