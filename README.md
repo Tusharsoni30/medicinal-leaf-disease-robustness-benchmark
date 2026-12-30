@@ -33,7 +33,7 @@ on real field photos. I wanted to know three things for medicinal plants:
 - INT8 quantisation cost six models at most 1.2 points, but broke four others
   (MobileNetV3-Small, DenseNet-121, MobileViT-S and EfficientNet-B0 lost 41 to 91 points).
 
-![Clean vs unseen-corruption accuracy](figures/robustness.png)
+![Clean vs unseen-corruption accuracy](robustness.png)
 
 ## Results
 
@@ -138,15 +138,12 @@ Main outputs, all under `PlantDiseaseProject/v2/` on Drive:
 
 ## Repository layout
 
-Suggested layout. Adjust it to match what you upload.
-
 ```
 plant_disease_v2.ipynb   main notebook
 splits.csv               frozen data split
 results.csv              final results for all twelve models
-figures/                 robustness chart and Grad-CAM panels
-paper/                   IEEE manuscript (LaTeX and PDF)
-README.md
+robustness.png           clean vs unseen-corruption chart
+README.md / README.pdf   this document
 ```
 
 ## Limitations
